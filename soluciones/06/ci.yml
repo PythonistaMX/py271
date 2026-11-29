@@ -1,6 +1,5 @@
 # Solución del ejercicio y del reto de demos/06.
-# Las acciones usan la versión mayor vista en el cuaderno 06 (v6),
-# no las versiones v4/v5 del fragmento de demos/06/README.md.
+# Las acciones usan la versión mayor vista en el cuaderno 06 (v6).
 
 name: CI de calidad
 
@@ -17,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: ["3.12", "3.13"]
+        python-version: ["3.13", "3.14", "3.15"]
     steps:
       - uses: actions/checkout@v6
 

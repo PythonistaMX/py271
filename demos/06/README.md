@@ -21,7 +21,7 @@ jobs:
 
       - uses: actions/setup-python@v6
         with:
-          python-version: "3.13"
+          python-version: "3.15"
 
       - run: pip install ruff pytest
 
@@ -35,5 +35,5 @@ jobs:
 ## Reto
 
 1. Añade un trigger `workflow_dispatch` para poder ejecutar el workflow manualmente.
-2. Extrae la versión de Python a un `env` o `matrix` y prueba con dos versiones (3.12 y 3.13).
+2. Extrae la versión de Python a un `env` o `matrix` y prueba con tres versiones (3.13, 3.14 y 3.15).
 3. Nombra el job de forma que aparezca como status check requerido en la rama protegida.
