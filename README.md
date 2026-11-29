@@ -93,6 +93,7 @@ py271/
 ├── demos/
 ├── img/
 ├── infra/
+├── soluciones/
 ├── 01_*.ipynb ... 21_*.ipynb
 ├── ALTERNOS.md
 ├── INSTRUCTOR_GUIDE.md
@@ -140,6 +141,10 @@ py271/
 | `demos/08/` | Sesión 3 — Linters, tipado y pruebas | `calculadora.py` con anotaciones de tipo + quality gates: `ruff`, `mypy` y `pytest` con `parametrize`; incluye reto de extensión |
 
 Cada subcarpeta tiene su propio `README.md` con instrucciones de ejecución y reto.
+
+## Soluciones
+
+`soluciones/` contiene las soluciones de los ejercicios de `demos/` y de los cuadernos, para el instructor o para revisión posterior.
 
 ## Entorno de trabajo
 

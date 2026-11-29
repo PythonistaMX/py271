@@ -1,9 +1,6 @@
 import pytest
 
-from calculadora import dividir
-from calculadora import multiplicar
-from calculadora import restar
-from calculadora import sumar
+from calculadora import dividir, multiplicar, restar, sumar
 
 
 @pytest.mark.parametrize(
