@@ -143,9 +143,11 @@ Cada subcarpeta tiene su propio `README.md` con instrucciones de ejecución y re
 
 ## Entorno de trabajo
 
-El curso se practica en **GitHub Codespaces** o en un [contenedor de desarrollo](https://containers.dev/) de *Visual Studio Code* (`.devcontainer/`). *Jupyter* corre dentro del contenedor, con *Python* 3.13 y las dependencias fijadas en `requirements.txt`. No se usa una máquina virtual.
+El curso se practica en **GitHub Codespaces** o en un [contenedor de desarrollo](https://containers.dev/) de *Visual Studio Code* (`.devcontainer/`). *Jupyter* corre dentro del contenedor, con *Python* 3.15 y las dependencias fijadas en `requirements.txt`. No se usa una máquina virtual.
 
 En la página del repositorio, el menú *Code* permite crear un *Codespace*. En *VS Code*, elige **Reopen in Container**.
+
+En cada *push* y *pull request* a `main`, el workflow **Notebooks Smoke Test** valida la sintaxis de todos los cuadernos y ejecuta con *nbclient* el 01-12 y el 21, en *Python* 3.13, 3.14 y 3.15. Los cuadernos 13-20 (GCP, Terraform o un anfitrión Linux) no se ejecutan en esa prueba.
 
 ## Uso local
 
