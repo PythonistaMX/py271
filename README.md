@@ -70,6 +70,7 @@ El tramo central del curso integra, de forma progresiva, estos conceptos:
 - ejecución con matriz de versiones y promoción por entornos;
 - *quality gates* con linters, tipado y pruebas automatizadas;
 - seguridad de cadena de suministro: *SBOM*, *provenance*, *attestations* y escaneo;
+- detección de secretos en el historial de *Git* con *gitleaks*, en local con *pre-commit* y en *CI*;
 - identidad federada con *OIDC* para evitar llaves estáticas;
 - *build* de contenedores con criterio de *runners hosted* y *self-hosted* endurecidos.
 
@@ -103,7 +104,7 @@ py271/
 
 ## Submódulos sugeridos
 
-- `apps/api-github-actions-demo`: aplicación base del curso — API Flask con cinco workflows de CI/CD.
+- `apps/api-github-actions-demo`: aplicación base del curso — API Flask con cinco workflows de CI/CD, más la detección de secretos con *gitleaks* (`.gitleaks.toml`, `.github/workflows/gitleaks.yml` y `.pre-commit-config.yaml`).
 - `infra/terraform-py271`: infraestructura del curso con Terraform — Cloud Run, Cloud SQL, Artifact Registry y WIF/OIDC.
 
 ## Tabla de contenidos
@@ -118,7 +119,7 @@ py271/
 - 08 - Linters, tipado y gestores de paquetes y entornos
 - 09 - Pruebas automatizadas con pytest
 - 10 - SBOM, provenance y attestations
-- 11 - Seguridad de dependencias e imágenes
+- 11 - Seguridad de dependencias e imágenes; detección de secretos en *Git* con *gitleaks*
 - 12 - Build de contenedores en Actions
 - 13 - Terraform: fundamentos y estado remoto
 - 14 - Terraform para Artifact Registry y Cloud Run
